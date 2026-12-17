@@ -53,14 +53,14 @@ Forecasts next-24h **electricity load, solar and wind** jointly; a router with z
 
 **Tech:** Python, PyTorch, Transformers, time-series forecasting
 
-#### [Latent Lens — Camera-Robust Contrastive Embeddings for Rare Retinal Diseases](https://github.com/akphp7/Latent-Lens-Camera-Robust-Contrastive-Embeddings-for-Rare-Retinal-Diseases)
+#### [Latent Lens — Camera-Robust Contrastive Embeddings for Rare Retinal Diseases](https://github.com/akphp7/Latent-Lens)
 ZEISS India BeyondCode'26 hackathon (solo). DINOv2-small fine-tuned with contrastive learning + camera-style randomisation.
 - Rare-disease macro AUROC **0.894 vs 0.837** over the frozen model; unseen-camera AUROC recovered from 0.742 → **0.825**.
 - Calibrated trust layer (ECE 0.024) with retrieval-backed explanations.
 
 **Tech:** PyTorch, DINOv2, SimCLR / SupCon, timm
 
-#### [DeliverIQ — Leakage-Aware Food Delivery ETA Prediction & Serving](https://github.com/akphp7/DeliverIQ-Leakage-Aware-Food-Delivery-ETA-Prediction-Serving-System)
+#### [DeliverIQ — Leakage-Aware Food Delivery ETA Prediction & Serving](https://github.com/akphp7/DeliverIQ)
 Predicts delivery time at order placement with a calibrated 80% range and top-3 SHAP reasons, served via FastAPI.
 - **3.13 min MAE**, R² 0.832; 80% interval covers **80.5%** of orders; R² 0.844 vs 0.76 published on the same benchmark.
 - ~65 ms per prediction, rule-based fallback, 33 pytest tests in CI.
@@ -93,7 +93,7 @@ Ranks container-scan findings by real-world risk using **CISA KEV + EPSS**, assi
 ### 🌐 Full-Stack & Systems
 
 - **[BookOps](https://github.com/akphp7/BookOps)** — multi-tenant booking & payments SaaS: public booking pages, OTP verification, Stripe 90/10 split payouts, Google Calendar sync. *(React, Node.js, MongoDB, Stripe)*
-- **[Multithreaded HTTP Proxy with LRU Cache](https://github.com/akphp7/Multithreaded-Proxy-Web-server-)** — C / POSIX threads; 300+ concurrent clients, **506× latency reduction** on cache hits, 430+ req/s.
+- **[Multithreaded HTTP Proxy with LRU Cache](https://github.com/akphp7/Multithreaded-Proxy-Server)** — C / POSIX threads; 300+ concurrent clients, **506× latency reduction** on cache hits, 430+ req/s.
 - **[Timetable System](https://github.com/akphp7/Timetable-System)** — conflict-free college timetable generator with role-based access and Excel export. *(Flask, SQLite)*
 
 ---
